@@ -38,7 +38,7 @@ be forced via the workflow's `ref` input.
 ## License
 
 The encoder is BSD 2-Clause plus the AOMedia Patent License 1.0. See
-[LICENSE.md](https://github.com/nekotrix/SVT-AV1-Essential/blob/Essential-v4.3.0/LICENSE.md)
+[LICENSE.md](https://github.com/nekotrix/SVT-AV1-Essential/blob/Essential-v4.3.1/LICENSE.md)
 for more details.
 These binaries are distributed unmodified.
 
